@@ -1,0 +1,13 @@
+$ vite --host 127.0.0.1 --port "5173" --strictPort
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m841[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m12:44:15 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Contact.tsx[22m
+[2m12:44:15 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Expertise.tsx[22m
+[2m12:46:43 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/components/Expertise.tsx, /src/components/Hero.tsx[22m
+[2m12:46:43 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Nav.tsx[22m
+[2m12:47:59 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/components/Expertise.tsx, /src/components/Hero.tsx[22m
+[2m12:48:01 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:49:44 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m12:49:46 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/components/Expertise.tsx, /src/components/Hero.tsx[22m
